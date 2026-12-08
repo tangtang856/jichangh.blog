@@ -165,11 +165,12 @@ a:hover {
 
 .nav-link {
   display: inline-block;
-  padding: 7px 12px;
+  padding: 7px 10px;
   border-radius: var(--radius-sm);
   color: var(--text-secondary);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -1921,7 +1922,120 @@ a:hover {
   }
 }
 
-@media (max-width: 860px) {
+/* Interactive Brand Compare */
+.compare-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.compare-presets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.compare-preset-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.compare-preset-btn:hover,
+.compare-preset-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.compare-selectors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.compare-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compare-field label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.compare-field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.compare-field select:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.compare-table th,
+.compare-table td {
+  border: 1px solid var(--border);
+  padding: 11px 12px;
+  text-align: left;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.compare-table thead th {
+  background: var(--surface-alt);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.compare-table tbody th {
+  width: 155px;
+  background: var(--bg);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.compare-win {
+  background: var(--teal-soft);
+  color: #115e59;
+  font-weight: 700;
+}
+
+.compare-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 960px) {
   .main-nav {
     display: none;
   }
@@ -1934,6 +2048,12 @@ a:hover {
   .section-banner,
   .two-col-info,
   .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .compare-selectors {
     grid-template-columns: 1fr;
   }
 }
