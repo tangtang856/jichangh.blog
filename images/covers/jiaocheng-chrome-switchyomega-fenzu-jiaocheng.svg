@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Chrome/Edge 搭配 ZeroOmega（SwitchyOmega）按域名自动切换教程">
+  <defs>
+    <linearGradient id="g_70022" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_70022)"/>
+  <circle cx="701" cy="119" r="180" fill="#2dd4bf" opacity="0.08"/>
+  <circle cx="149" cy="420" r="140" fill="#5eead4" opacity="0.07"/>
+  <g transform="translate(510,92)" opacity="0.9">
+        <line x1="30" y1="40" x2="140" y2="25" stroke="#2dd4bf" stroke-width="2.5" opacity="0.6"/>
+        <line x1="140" y1="25" x2="215" y2="115" stroke="#5eead4" stroke-width="2.5" opacity="0.6"/>
+        <line x1="30" y1="40" x2="95" y2="165" stroke="#5eead4" stroke-width="2.5" opacity="0.5"/>
+        <line x1="95" y1="165" x2="215" y2="115" stroke="#2dd4bf" stroke-width="2.5" opacity="0.6"/>
+        <line x1="140" y1="25" x2="95" y2="165" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.45"/>
+        <circle cx="30" cy="40" r="14" fill="#2dd4bf"/>
+        <circle cx="140" cy="25" r="18" fill="#5eead4"/>
+        <circle cx="215" cy="115" r="15" fill="#2dd4bf"/>
+        <circle cx="95" cy="165" r="13" fill="#ffffff" opacity="0.9"/>
+      </g>
+  <rect x="48" y="54" width="340" height="34" rx="17" fill="#2dd4bf" opacity="0.22"/>
+  <text x="66" y="76" fill="#ccfbf1" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">开发与路由教程 · 平台：Windows / macOS</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">Chrome/Edge 搭配 ZeroOme</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">ga（SwitchyOmega）按域名…</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#5eead4"/>
+  <text x="48" y="286" fill="#ccfbf1" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">使用教程 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#2dd4bf" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#007</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="落地 IP 科普：机房 IP、广播 IP、原生 IP 与家宽 IP 的真实区别">
+  <defs>
+    <linearGradient id="g_85659" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#1e4d7b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_85659)"/>
+  <circle cx="667" cy="73" r="180" fill="#fb923c" opacity="0.08"/>
+  <circle cx="103" cy="420" r="140" fill="#fdba74" opacity="0.07"/>
+  <g transform="translate(525,88)">
+        <rect x="0" y="0" width="210" height="52" rx="8" fill="rgba(255,255,255,0.12)" stroke="#fb923c" stroke-width="2"/>
+        <circle cx="24" cy="26" r="7" fill="#fdba74"/><rect x="46" y="21" width="120" height="10" rx="5" fill="#ffedd5" opacity="0.8"/>
+        <rect x="0" y="68" width="210" height="52" rx="8" fill="rgba(255,255,255,0.1)" stroke="#fdba74" stroke-width="2"/>
+        <circle cx="24" cy="94" r="7" fill="#fb923c"/><rect x="46" y="89" width="100" height="10" rx="5" fill="#ffedd5" opacity="0.7"/>
+        <rect x="0" y="136" width="210" height="52" rx="8" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.4"/>
+        <circle cx="24" cy="162" r="7" fill="#ffffff"/><rect x="46" y="157" width="135" height="10" rx="5" fill="#ffedd5" opacity="0.6"/>
+      </g>
+  <rect x="48" y="54" width="210" height="34" rx="17" fill="#fb923c" opacity="0.22"/>
+  <text x="66" y="76" fill="#ffedd5" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">线路架构 · 线路架构</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">落地 IP 科普：机房 IP、广播</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800"> IP、原生 IP 与家宽 IP …</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#fdba74"/>
+  <text x="48" y="286" fill="#ffedd5" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#fb923c" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#138</text>
+</svg>

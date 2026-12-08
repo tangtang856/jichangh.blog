@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="使用教程栏目示意">
+  <rect width="640" height="320" fill="#f8fafc"/>
+  <rect x="60" y="48" width="520" height="224" rx="12" fill="#0f172a"/>
+  <circle cx="92" cy="76" r="6" fill="#f87171"/>
+  <circle cx="114" cy="76" r="6" fill="#fbbf24"/>
+  <circle cx="136" cy="76" r="6" fill="#34d399"/>
+  <rect x="92" y="114" width="180" height="12" rx="6" fill="#38bdf8"/>
+  <rect x="92" y="144" width="380" height="10" rx="5" fill="#64748b"/>
+  <rect x="92" y="170" width="320" height="10" rx="5" fill="#64748b"/>
+  <rect x="92" y="206" width="140" height="30" rx="6" fill="#0d9488"/>
+  <text x="162" y="226" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="13" font-weight="700">STEP BY STEP</text>
+</svg>

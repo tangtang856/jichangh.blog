@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Apple TV（tvOS）使用 Shadowrocket/Stash 配置 4K 流媒体教程">
+  <defs>
+    <linearGradient id="g_21766" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#083344"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_21766)"/>
+  <circle cx="703" cy="97" r="180" fill="#22d3ee" opacity="0.08"/>
+  <circle cx="127" cy="420" r="140" fill="#67e8f9" opacity="0.07"/>
+  <g transform="translate(545,85)">
+        <path d="M90 10 L170 42 V112 C170 165 132 200 90 218 C48 200 10 165 10 112 V42 Z" fill="rgba(255,255,255,0.08)" stroke="#22d3ee" stroke-width="3"/>
+        <path d="M58 112 L82 136 L128 84" fill="none" stroke="#67e8f9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+  <rect x="48" y="54" width="290" height="34" rx="17" fill="#22d3ee" opacity="0.22"/>
+  <text x="66" y="76" fill="#cffafe" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">苹果生态教程 · 平台：tvOS</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">Apple TV（tvOS）使用 Shad</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">owrocket/Stash 配置 4K …</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#67e8f9"/>
+  <text x="48" y="286" fill="#cffafe" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">使用教程 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#005</text>
+</svg>

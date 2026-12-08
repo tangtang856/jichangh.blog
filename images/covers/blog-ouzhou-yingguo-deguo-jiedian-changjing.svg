@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="欧洲（英国/德国/荷兰）节点延迟特征与跨境业务适用场景">
+  <defs>
+    <linearGradient id="g_68494" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#44403c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_68494)"/>
+  <circle cx="679" cy="81" r="180" fill="#fbbf24" opacity="0.08"/>
+  <circle cx="111" cy="420" r="140" fill="#f59e0b" opacity="0.07"/>
+  <g transform="translate(625,189)">
+        <circle r="102" fill="rgba(255,255,255,0.06)" stroke="#fbbf24" stroke-width="2.5"/>
+        <ellipse rx="48" ry="102" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.75"/>
+        <line x1="-102" y1="0" x2="102" y2="0" stroke="#fef3c7" stroke-width="1.5" opacity="0.5"/>
+        <ellipse rx="102" ry="38" fill="none" stroke="#fef3c7" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="48" cy="-34" r="8" fill="#f59e0b"/>
+        <circle cx="-42" cy="28" r="7" fill="#ffffff"/>
+      </g>
+  <rect x="48" y="54" width="210" height="34" rx="17" fill="#fbbf24" opacity="0.22"/>
+  <text x="66" y="76" fill="#fef3c7" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">线路架构 · 线路架构</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">欧洲（英国/德国/荷兰）节点</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">延迟特征与跨境业务适用场景</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#f59e0b"/>
+  <text x="48" y="286" fill="#fef3c7" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#148</text>
+</svg>

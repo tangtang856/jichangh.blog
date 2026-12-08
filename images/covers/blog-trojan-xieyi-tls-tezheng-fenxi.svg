@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Trojan 协议为什么长期稳定？HTTPS 流量特征与部署成本解析">
+  <defs>
+    <linearGradient id="g_10229" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#31102f"/>
+      <stop offset="100%" stop-color="#701a75"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_10229)"/>
+  <circle cx="666" cy="74" r="180" fill="#f472b6" opacity="0.08"/>
+  <circle cx="104" cy="420" r="140" fill="#c084fc" opacity="0.07"/>
+  <g transform="translate(515,107)">
+        <rect x="0" y="0" width="215" height="44" rx="10" fill="rgba(255,255,255,0.12)" stroke="#f472b6"/>
+        <rect x="18" y="14" width="90" height="14" rx="7" fill="#f472b6"/>
+        <rect x="0" y="72" width="215" height="44" rx="10" fill="rgba(255,255,255,0.16)" stroke="#c084fc"/>
+        <rect x="18" y="86" width="135" height="14" rx="7" fill="#c084fc"/>
+        <rect x="0" y="144" width="215" height="44" rx="10" fill="rgba(255,255,255,0.1)" stroke="#ffffff" stroke-opacity="0.4"/>
+        <rect x="18" y="158" width="110" height="14" rx="7" fill="#ffffff" opacity="0.85"/>
+      </g>
+  <rect x="48" y="54" width="242" height="34" rx="17" fill="#f472b6" opacity="0.22"/>
+  <text x="66" y="76" fill="#fce7f3" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">协议与安全 · 协议与安全</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">Trojan 协议为什么长期稳定？</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">HTTPS 流量特征与部署成本…</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#c084fc"/>
+  <text x="48" y="286" fill="#fce7f3" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#f472b6" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#168</text>
+</svg>

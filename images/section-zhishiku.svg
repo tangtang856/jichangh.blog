@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="知识库栏目示意">
+  <rect width="640" height="320" fill="#f0fdfa"/>
+  <g stroke="#0d9488" stroke-width="3" fill="none" opacity="0.55">
+    <path d="M130 160 L320 90 L510 160 L320 230 Z"/>
+    <path d="M320 90 L320 230"/>
+  </g>
+  <circle cx="130" cy="160" r="24" fill="#0f4c81"/>
+  <circle cx="320" cy="90" r="28" fill="#0d9488"/>
+  <circle cx="510" cy="160" r="24" fill="#0f4c81"/>
+  <circle cx="320" cy="230" r="24" fill="#0284c7"/>
+  <text x="130" y="165" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="13" font-weight="700">协议</text>
+  <text x="320" y="95" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="14" font-weight="700">百科</text>
+  <text x="510" y="165" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="13" font-weight="700">线路</text>
+  <text x="320" y="235" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="13" font-weight="700">规则</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场排行评分模型示意图">
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <rect x="56" y="54" width="688" height="342" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="114" fill="#0f4c81" font-family="system-ui" font-size="20" font-weight="700">RANKING METHODOLOGY</text>
+  <text x="96" y="160" fill="#0f172a" font-family="system-ui" font-size="34" font-weight="800">多维度机场排行与评分体系</text>
+  <rect x="96" y="210" width="520" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="96" y="210" width="440" height="24" rx="12" fill="#0f4c81"/>
+  <rect x="96" y="254" width="520" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="96" y="254" width="385" height="24" rx="12" fill="#0d9488"/>
+  <rect x="96" y="298" width="520" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="96" y="298" width="320" height="24" rx="12" fill="#0284c7"/>
+  <text x="634" y="228" fill="#0f172a" font-family="system-ui" font-size="16" font-weight="700">稳定性 35%</text>
+  <text x="634" y="272" fill="#0f172a" font-family="system-ui" font-size="16" font-weight="700">速度 25%</text>
+  <text x="634" y="316" fill="#0f172a" font-family="system-ui" font-size="16" font-weight="700">性价比 20%</text>
+</svg>

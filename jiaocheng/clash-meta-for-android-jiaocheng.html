@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clash Meta for Android（CMFA）安卓端完整配置教程 - 机场汇</title>
+  <meta name="description" content="Clash Meta for Android（CMFA）安卓端完整配置教程：针对 Android 平台的入门级分步实操指南，重点讲解安卓端导入订阅、开启自动更新、选择规则模式与延迟测速，附常见问题排查清单。">
+  <meta name="keywords" content="Clash Meta for Android（CMFA）安卓端完整配置教程, Android, 安卓端教程, 使用教程, 机场推荐梯子推荐">
+  <meta name="author" content="机场汇编辑部">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://jichangh.blog/jiaocheng/clash-meta-for-android-jiaocheng.html">
+  <meta property="og:site_name" content="机场汇">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Clash Meta for Android（CMFA）安卓端完整配置教程 - 机场汇">
+  <meta property="og:description" content="Clash Meta for Android（CMFA）安卓端完整配置教程：针对 Android 平台的入门级分步实操指南，重点讲解安卓端导入订阅、开启自动更新、选择规则模式与延迟测速，附常见问题排查清单。">
+  <meta property="og:url" content="https://jichangh.blog/jiaocheng/clash-meta-for-android-jiaocheng.html">
+  <meta property="og:image" content="https://jichangh.blog/images/covers/jiaocheng-clash-meta-for-android-jiaocheng.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Clash Meta for Android（CMFA）安卓端完整配置教程 - 机场汇">
+  <meta name="twitter:description" content="Clash Meta for Android（CMFA）安卓端完整配置教程：针对 Android 平台的入门级分步实操指南，重点讲解安卓端导入订阅、开启自动更新、选择规则模式与延迟测速，附常见问题排查清单。">
+  <meta name="twitter:image" content="https://jichangh.blog/images/covers/jiaocheng-clash-meta-for-android-jiaocheng.svg">
+  <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangh.blog/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://jichangh.blog/jiaocheng/"},{"@type":"ListItem","position":3,"name":"Clash Meta for Android（CMFA）安卓端完整配置教程","item":"https://jichangh.blog/jiaocheng/clash-meta-for-android-jiaocheng.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Clash Meta for Android（CMFA）安卓端完整配置教程","description":"Clash Meta for Android（CMFA）安卓端完整配置教程：针对 Android 平台的入门级分步实操指南，重点讲解安卓端导入订阅、开启自动更新、选择规则模式与延迟测速，附常见问题排查清单。","url":"https://jichangh.blog/jiaocheng/clash-meta-for-android-jiaocheng.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://jichangh.blog/jiaocheng/clash-meta-for-android-jiaocheng.html"},"image":"https://jichangh.blog/images/covers/jiaocheng-clash-meta-for-android-jiaocheng.svg","inLanguage":"zh-CN","datePublished":"2027-10-29T00:00:00+08:00","dateModified":"2027-12-08T00:00:00+08:00","articleSection":"使用教程","author":{"@type":"Organization","name":"机场汇编辑部"},"publisher":{"@type":"Organization","name":"机场汇","url":"https://jichangh.blog/","logo":{"@type":"ImageObject","url":"https://jichangh.blog/images/logo.svg"}}}</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="../index.html" aria-label="机场汇 首页">
+        <img src="../images/logo.svg" alt="机场汇 标识" width="32" height="32" class="brand-logo">
+        <span class="brand-text">
+          <strong class="brand-name">机场汇</strong>
+          <span class="brand-domain">jichangh.blog</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <ul class="nav-list">
+        <li><a href="../index.html" class="nav-link">首页</a></li>
+        <li><a href="../tuijian/index.html" class="nav-link">机场推荐</a></li>
+        <li><a href="../zhishiku/index.html" class="nav-link">知识库</a></li>
+        <li><a href="../jiaocheng/index.html" class="nav-link is-active" aria-current="page">使用教程</a></li>
+        <li><a href="../blog/index.html" class="nav-link">博客文章</a></li>
+        <li><a href="../paihang/index.html" class="nav-link">机场排行</a></li>
+        <li><a href="../ceping/index.html" class="nav-link">机场测评</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <details class="contact-dropdown">
+          <summary aria-label="展开联络我们菜单">联络我们</summary>
+          <div class="contact-popover">
+            <p class="contact-popover-title">商务合作与编辑部联络</p>
+            <p class="contact-popover-desc">欢迎机场品牌收录评测、商务推广合作、线路数据勘误及读者选型咨询，通常于 24 小时内回复。</p>
+            <div class="contact-btn-stack">
+              <a class="contact-channel-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%5Bjichangh.blog%5D%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C%E4%B8%8E%E5%92%A8%E8%AF%A2">
+                <span>Gmail 邮件联络</span>
+                <span class="contact-channel-handle">xintangtang888@gmail.com</span>
+              </a>
+              <a class="contact-channel-btn contact-btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                <span>Telegram 在线对接</span>
+                <span class="contact-channel-handle">@xintangtang</span>
+              </a>
+            </div>
+            <a class="contact-popover-more" href="../contact.html">查看完整合作规范与联络方式 →</a>
+          </div>
+        </details>
+        <a class="search-trigger" href="../search.html" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="search-trigger-label">搜索</span>
+        </a>
+        <details class="mobile-nav">
+          <summary aria-label="展开或收起导航菜单">菜单</summary>
+          <div class="mobile-nav-panel">
+            <ul>
+            <li><a href="../index.html">首页</a></li>
+            <li><a href="../tuijian/index.html">机场推荐</a></li>
+            <li><a href="../zhishiku/index.html">知识库</a></li>
+            <li><a href="../jiaocheng/index.html" class="is-active">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+            <li><a href="../paihang/index.html">机场排行</a></li>
+            <li><a href="../ceping/index.html">机场测评</a></li>
+            <li><a href="../contact.html">联络我们</a></li>
+              <li><a href="../search.html">站内搜索</a></li>
+            <li><a href="../about.html">关于与编辑规范</a></li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="site-main">
+
+<div class="container page-shell">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <ol class="breadcrumb-list">
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="index.html">使用教程</a></li>
+      <li aria-current="page">Clash Meta for Android（CMFA）安卓端完整配置教程</li>
+    </ol>
+  </nav>
+
+  <div class="content-layout">
+    <article class="article-main">
+      <header class="article-header">
+        <div class="article-badges">
+          <a class="badge" href="index.html">使用教程</a>
+          <span class="badge badge-subtle">安卓端教程</span>
+          <span class="badge badge-subtle">平台：Android</span>
+          <span class="badge badge-subtle">难度：入门</span>
+        </div>
+        <h1 class="article-title">Clash Meta for Android（CMFA）安卓端完整配置教程</h1>
+        <p class="article-lead">Clash Meta for Android（CMFA）安卓端完整配置教程：针对 Android 平台的入门级分步实操指南，重点讲解安卓端导入订阅、开启自动更新、选择规则模式与延迟测速，附常见问题排查清单。</p>
+        <dl class="article-meta">
+          <div><dt>发布日期</dt><dd><time datetime="2027-10-29">2027-10-29</time></dd></div>
+          <div><dt>最近更新</dt><dd><time datetime="2027-12-08">2027-12-08</time></dd></div>
+          <div><dt>阅读时长</dt><dd>约 6 分钟</dd></div>
+          <div><dt>适用平台</dt><dd>Android</dd></div>
+        </dl>
+      </header>
+
+      <figure class="article-cover">
+        <img src="../images/covers/jiaocheng-clash-meta-for-android-jiaocheng.svg" alt="Clash Meta for Android（CMFA）安卓端完整配置教程 配置流程图" width="800" height="450">
+        <figcaption>Android 环境配置与规则分流标准流程</figcaption>
+      </figure>
+
+      <section class="callout-takeaways" aria-labelledby="takeaways-heading">
+        <h2 id="takeaways-heading">核心要点速览</h2>
+        <ul>
+          <li>本教程面向 <strong>Android</strong> 平台，核心解决：安卓端导入订阅、开启自动更新、选择规则模式与延迟测速。</li>
+          <li>请始终从官方开源仓库或正规应用商店获取客户端，切勿安装来路不明的第三方打包程序。</li>
+          <li>配置完成后推荐默认启用「规则模式（Rule）」，兼顾国内服务直连与海外节点低延迟访问。</li>
+        </ul>
+      </section>
+
+      <div class="prose">
+        <h2 id="prep">一、配置前准备</h2>
+        <ul>
+          <li><strong>系统环境</strong>：确认当前 Android 系统已更新至受支持的稳定版本，且系统时间开启自动同步（误差需控制在 1 分钟以内）。</li>
+          <li><strong>有效订阅链接</strong>：提前在服务商后台复制通用订阅地址（支持 Clash/Mihomo、sing-box 或通用节点格式）。如尚未选定服务，可参考 <a href="../tuijian/index.html">15 家机场推荐列表</a> 或 <a href="../paihang/index.html">机场排行榜</a>。</li>
+          <li><strong>清理冲突程序</strong>：关闭系统中正在运行的其他代理或 VPN 客户端，防止本地监听端口冲突。</li>
+        </ul>
+
+        <h2 id="steps">二、分步配置操作</h2>
+        <h3>步骤 1：安装并启动客户端</h3>
+        <p>根据 Android 硬件架构下载对应的官方发行版。首次启动时如系统弹出网络权限或防火墙放行提示，请点击允许。若涉及内核版本选择，优先启用 <code>Mihomo</code> 或 <code>sing-box</code> 现代内核，以完整支持 <code>VLESS</code>、<code>SS-2022</code>、<code>Trojan</code> 与 <code>Hysteria2</code> 协议。</p>
+
+        <h3>步骤 2：导入订阅与开启定时更新</h3>
+        <ol>
+          <li>打开客户端的「订阅 / Profiles」管理界面，粘贴你的专属订阅链接。</li>
+          <li>点击导入并等待配置解析完成，确认节点列表已正常拉取（常见地区包括香港、日本、新加坡、美国等）。</li>
+          <li>在配置属性中开启 <strong>自动更新</strong>（建议周期 24 小时），确保服务端节点变更后自动同步。</li>
+        </ol>
+
+        <h3>步骤 3：针对「安卓端导入订阅、开启自动更新、选择规则模式与延迟测速」的关键设置</h3>
+        <p>激活配置文件后，将代理模式切换为 <strong>规则模式（Rule）</strong>。点击测速按钮执行 URL Test 真连接延迟测试，优先选取延迟稳定且无丢包的近区节点。如需要让命令行工具或不支持系统代理的桌面软件同样走分流，可按需开启 TUN 虚拟网卡或局部 SOCKS5 监听端口。</p>
+
+        <h2 id="verify">三、连通性验收与常见问题排查</h2>
+        <table>
+          <thead>
+            <tr><th>常见问题</th><th>核心原因</th><th>快速排查方法</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>订阅拉取超时或报错 403</td><td>订阅链接过期、网络波动或本地代理冲突</td><td>先关闭旧代理重试，或前往官网后台重置/复制备用订阅地址</td></tr>
+            <tr><td>节点测速全部显示 Timeout</td><td>本机系统时间偏差过大或内核版本过旧</td><td>校准系统自动时钟，并升级客户端至最新版本</td></tr>
+            <tr><td>开启后国内网站访问变慢</td><td>误选了全局模式（Global）或 DNS 分流异常</td><td>切回规则模式（Rule），并参考 <a href="../zhishiku/dingyue-lianjie-yu-fenliu-guize.html">分流规则百科</a> 核验配置</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="brands">四、适配本教程的参考机场品牌</h2>
+        <p>以下收录品牌均提供标准订阅链接，可直接配合本教程完成一键导入（按本站推荐排名参考）：</p>
+        <table>
+          <thead>
+            <tr><th>品牌名称</th><th>线路架构</th><th>起步价格</th><th>入门流量</th><th>操作</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="../ceping/feimaoyun.html">#3 飞猫云</a></td><td>IEPL/IPLC / 优质中转</td><td><strong>¥7 /月起</strong></td><td>150 GB/月</td><td><a class="table-cta" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow sponsored">前往官网 ↗</a></td></tr>
+            <tr><td><a href="../ceping/firefly.html">#8 萤火虫（Firefly）</a></td><td>优质线路</td><td><strong>¥8 /月起</strong></td><td>60 GB/月</td><td><a class="table-cta" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow sponsored">前往官网 ↗</a></td></tr>
+            <tr><td><a href="../ceping/wavenet.html">#13 浪网 WaveNet</a></td><td>自研客户端优化线路</td><td><strong>¥30 /月起</strong></td><td>150 GB/月</td><td><a class="table-cta" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="noopener noreferrer nofollow sponsored">前往官网 ↗</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="sources-box" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">信息来源与核验记录</h2>
+        <ul>
+          <li><strong>机场汇多平台实机配置与官方文档整理</strong>（核验日期：2027-12-08）</li>
+        </ul>
+      </section>
+
+      <div class="article-tags" aria-label="文章标签">
+        <span class="tags-label">标签：</span>
+        <span class="tag-pill">#使用教程</span>
+        <span class="tag-pill">#安卓端教程</span>
+        <span class="tag-pill">#Android</span>
+        <span class="tag-pill">#机场推荐梯子推荐</span>
+      </div>
+
+      <nav class="article-pager" aria-label="使用教程上下篇导航">
+        <a class="pager-item" href="ios-waiguo-apple-id-xiazai-zhuyi.html">
+          <span class="pager-label">← 上一篇</span>
+          <span class="pager-title">iOS 客户端更新维护与订阅自动同步最佳实践</span>
+        </a>
+        <a class="pager-item pager-center" href="index.html">
+          <span class="pager-label">栏目目录</span>
+          <span class="pager-title">使用教程</span>
+        </a>
+        <a class="pager-item pager-next" href="v2rayng-android-rumen-jiaocheng.html">
+          <span class="pager-label">下一篇 →</span>
+          <span class="pager-title">v2rayNG 安卓客户端订阅分组导入与真连接测试教程</span>
+        </a>
+      </nav>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="section-subtitle">同系列延伸教程</h2>
+        <div class="card-grid card-grid-2">
+          <article class="content-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Android</span><span class="badge badge-subtle">入门</span><time class="card-date">2027-12-08</time></div>
+              <h3 class="card-title"><a href="v2rayng-android-rumen-jiaocheng.html">v2rayNG 安卓客户端订阅分组导入与真连接测试教程</a></h3>
+              <p class="card-summary">适用 Android（入门）：开源轻量安卓客户端的订阅管理、绕过局域网与大陆地址设置。</p>
+              <div class="card-footer"><a class="card-link" href="v2rayng-android-rumen-jiaocheng.html">查看教程 →</a><span class="reading-time">约 4 分钟</span></div>
+            </div>
+          </article>
+          <article class="content-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Android</span><span class="badge badge-subtle">进阶</span><time class="card-date">2027-12-08</time></div>
+              <h3 class="card-title"><a href="nekobox-android-peizhi-jiaocheng.html">NekoBox for Android 多协议客户端配置与分流指南</a></h3>
+              <p class="card-summary">适用 Android（进阶）：基于 sing-box 内核的安卓客户端配置 VLESS/Hysteria2 节点。</p>
+              <div class="card-footer"><a class="card-link" href="nekobox-android-peizhi-jiaocheng.html">查看教程 →</a><span class="reading-time">约 5 分钟</span></div>
+            </div>
+          </article>
+          <article class="content-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Android</span><span class="badge badge-subtle">入门</span><time class="card-date">2027-12-08</time></div>
+              <h3 class="card-title"><a href="surfboard-android-shiyong-jiaocheng.html">Surfboard 安卓端导入托管配置与流量统计教程</a></h3>
+              <p class="card-summary">适用 Android（入门）：简洁省电的安卓代理工具配置导入、策略组切换与速度监控。</p>
+              <div class="card-footer"><a class="card-link" href="surfboard-android-shiyong-jiaocheng.html">查看教程 →</a><span class="reading-time">约 6 分钟</span></div>
+            </div>
+          </article>
+          <article class="content-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Android</span><span class="badge badge-subtle">入门</span><time class="card-date">2027-12-08</time></div>
+              <h3 class="card-title"><a href="hiddify-android-rumen-jiaocheng.html">Hiddify 安卓版一键导入订阅与地区规则设置</a></h3>
+              <p class="card-summary">适用 Android（入门）：零复杂参数快速上手 Hiddify 安卓端并开启国内直连。</p>
+              <div class="card-footer"><a class="card-link" href="hiddify-android-rumen-jiaocheng.html">查看教程 →</a><span class="reading-time">约 4 分钟</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </article>
+
+    <aside class="sidebar" aria-label="侧边栏导航">
+  <div class="sidebar-card toc-card">
+    <h2 class="sidebar-title">本文目录</h2>
+    <div class="toc-content">
+      <nav aria-label="文章目录">
+        <ul>
+          <li><a href="#prep">一、配置前准备</a></li>
+          <li><a href="#steps">二、分步配置操作</a></li>
+          <li><a href="#verify">三、验收与常见问题排查</a></li>
+          <li><a href="#brands">四、适配的参考机场品牌</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <h2 class="sidebar-title">百科栏目导航</h2>
+    <ul class="sidebar-list">
+      <li><a href="../tuijian/index.html">机场推荐</a></li>
+      <li><a href="../zhishiku/index.html">知识库</a></li>
+      <li><a href="../jiaocheng/index.html" class="is-active">使用教程</a></li>
+      <li><a href="../blog/index.html">博客文章</a></li>
+      <li><a href="../paihang/index.html">机场排行</a></li>
+      <li><a href="../ceping/index.html">机场测评</a></li>
+    </ul>
+  </div>
+  <div class="sidebar-card">
+    <h2 class="sidebar-title">热门品牌直达</h2>
+    <ul class="sidebar-list">
+      <li><a href="../ceping/breezenet.html">#1 微风网络 Breezenet（¥8 /月起）</a></li>
+      <li><a href="../ceping/muguang.html">#2 暮光网络（¥20 /月起）</a></li>
+      <li><a href="../ceping/feimaoyun.html">#3 飞猫云（¥7 /月起）</a></li>
+      <li><a href="../ceping/dalaoyun.html">#4 大佬云（¥18 /月起）</a></li>
+      <li><a href="../ceping/wuyou.html">#5 无忧（¥19 /月起）</a></li>
+      <li><a href="../ceping/lingmao.html">#6 灵猫（¥25 /月起）</a></li>
+    </ul>
+  </div>
+</aside>
+  </div>
+</div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a class="footer-brand" href="../index.html">
+          <img src="../images/logo.svg" alt="机场汇" width="28" height="28">
+          <span>机场汇 · jichangh.blog</span>
+        </a>
+        <p class="footer-desc">jichangh.blog 是聚焦机场推荐梯子推荐的中文知识库与百科全书，系统整理 15 家主流机场品牌价格流量对比、150 篇专题博客文章、50 篇全平台使用教程、线路知识库、客观排行与独立测评。</p>
+        <p class="footer-note">价格与流量信息定期核验，实际套餐以各品牌官网实时页面为准。</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">核心栏目</h2>
+        <ul class="footer-links">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../tuijian/index.html">机场推荐</a></li>
+          <li><a href="../zhishiku/index.html">知识库</a></li>
+          <li><a href="../jiaocheng/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+          <li><a href="../paihang/index.html">机场排行</a></li>
+          <li><a href="../ceping/index.html">机场测评</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">索引与辅助</h2>
+        <ul class="footer-links">
+          <li><a href="../contact.html">联络我们</a></li>
+          <li><a href="../search.html">站内搜索</a></li>
+          <li><a href="../about.html">关于本站与编辑规范</a></li>
+          <li><a href="../sitemap.xml">站点地图 (XML)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2027 机场汇 (jichangh.blog) · 机场推荐梯子推荐知识库与百科全书</p>
+      <p class="footer-meta">纯 HTML5 + 原生 CSS · 零重型框架 · 全站标准相对路径 · <a class="back-to-top" href="#top">↑ 返回顶部</a></p>
+    </div>
+  </footer>
+  
+</body>
+</html>

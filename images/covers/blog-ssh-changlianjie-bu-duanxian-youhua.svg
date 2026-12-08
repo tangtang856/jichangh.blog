@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="远程服务器 SSH 长连接频繁断线？从专线选择到 KeepAlive 优化">
+  <defs>
+    <linearGradient id="g_45162" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_45162)"/>
+  <circle cx="653" cy="87" r="180" fill="#c084fc" opacity="0.08"/>
+  <circle cx="117" cy="420" r="140" fill="#e879f9" opacity="0.07"/>
+  <g transform="translate(515,95)">
+        <circle cx="22" cy="95" r="16" fill="#ffffff"/>
+        <path d="M38 95 C90 95 95 28 145 28" fill="none" stroke="#c084fc" stroke-width="4"/>
+        <path d="M38 95 L145 95" fill="none" stroke="#e879f9" stroke-width="4"/>
+        <path d="M38 95 C90 95 95 162 145 162" fill="none" stroke="#f3e8ff" stroke-width="3" stroke-dasharray="6 5"/>
+        <rect x="145" y="10" width="76" height="36" rx="8" fill="#c084fc"/>
+        <rect x="145" y="77" width="76" height="36" rx="8" fill="#e879f9"/>
+        <rect x="145" y="144" width="76" height="36" rx="8" fill="rgba(255,255,255,0.2)"/>
+      </g>
+  <rect x="48" y="54" width="274" height="34" rx="17" fill="#c084fc" opacity="0.22"/>
+  <text x="66" y="76" fill="#f3e8ff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">AI 与办公 · AI 与办公</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">远程服务器 SSH 长连接频繁断</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">线？从专线选择到 KeepAliv…</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#e879f9"/>
+  <text x="48" y="286" fill="#f3e8ff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#c084fc" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#164</text>
+</svg>

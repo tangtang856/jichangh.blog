@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="家庭网络基础优化：光猫改桥接与有线直连对代理延迟的改善">
+  <defs>
+    <linearGradient id="g_5840" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_5840)"/>
+  <circle cx="668" cy="112" r="180" fill="#34d399" opacity="0.08"/>
+  <circle cx="142" cy="420" r="140" fill="#a7f3d0" opacity="0.07"/>
+  <g transform="translate(525,82)">
+        <rect x="0" y="0" width="210" height="52" rx="8" fill="rgba(255,255,255,0.12)" stroke="#34d399" stroke-width="2"/>
+        <circle cx="24" cy="26" r="7" fill="#a7f3d0"/><rect x="46" y="21" width="120" height="10" rx="5" fill="#d1fae5" opacity="0.8"/>
+        <rect x="0" y="68" width="210" height="52" rx="8" fill="rgba(255,255,255,0.1)" stroke="#a7f3d0" stroke-width="2"/>
+        <circle cx="24" cy="94" r="7" fill="#34d399"/><rect x="46" y="89" width="100" height="10" rx="5" fill="#d1fae5" opacity="0.7"/>
+        <rect x="0" y="136" width="210" height="52" rx="8" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.4"/>
+        <circle cx="24" cy="162" r="7" fill="#ffffff"/><rect x="46" y="157" width="135" height="10" rx="5" fill="#d1fae5" opacity="0.6"/>
+      </g>
+  <rect x="48" y="54" width="210" height="34" rx="17" fill="#34d399" opacity="0.22"/>
+  <text x="66" y="76" fill="#d1fae5" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">使用经验 · 使用经验</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">家庭网络基础优化：光猫改桥</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">接与有线直连对代理延迟的…</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#a7f3d0"/>
+  <text x="48" y="286" fill="#d1fae5" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#34d399" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#112</text>
+</svg>

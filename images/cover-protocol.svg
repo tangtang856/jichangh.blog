@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="代理协议对比示意图">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="60" y="65" width="680" height="320" rx="16" fill="#1e293b"/>
+  <text x="100" y="128" fill="#38bdf8" font-family="system-ui" font-size="22" font-weight="700">PROTOCOL ARCHITECTURE</text>
+  <text x="100" y="176" fill="#ffffff" font-family="system-ui" font-size="36" font-weight="800">主流代理协议技术对比</text>
+  <rect x="100" y="220" width="136" height="54" rx="8" fill="#0f4c81"/>
+  <rect x="256" y="220" width="136" height="54" rx="8" fill="#0d9488"/>
+  <rect x="412" y="220" width="136" height="54" rx="8" fill="#0284c7"/>
+  <rect x="568" y="220" width="136" height="54" rx="8" fill="#334155"/>
+  <text x="168" y="253" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="700">SS / 2022</text>
+  <text x="324" y="253" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="700">Trojan</text>
+  <text x="480" y="253" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="700">VLESS</text>
+  <text x="636" y="253" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="700">Hysteria2</text>
+  <text x="100" y="330" fill="#94a3b8" font-family="system-ui" font-size="18">jichangh.blog · 知识库百科配图</text>
+</svg>

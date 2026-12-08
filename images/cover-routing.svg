@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="跨境线路架构示意图">
+  <rect width="800" height="450" fill="#f0f9ff"/>
+  <rect x="56" y="56" width="688" height="338" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <text x="96" y="114" fill="#0d9488" font-family="system-ui" font-size="20" font-weight="700">ROUTING &amp; TRANSIT</text>
+  <text x="96" y="160" fill="#0f172a" font-family="system-ui" font-size="34" font-weight="800">直连、中转与 IEPL / IPLC 专线</text>
+  <circle cx="150" cy="268" r="34" fill="#0f4c81"/>
+  <circle cx="400" cy="268" r="38" fill="#0d9488"/>
+  <circle cx="650" cy="268" r="34" fill="#0284c7"/>
+  <line x1="184" y1="268" x2="362" y2="268" stroke="#0f4c81" stroke-width="5" stroke-dasharray="10 6"/>
+  <line x1="438" y1="268" x2="616" y2="268" stroke="#0d9488" stroke-width="5"/>
+  <text x="150" y="274" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="15" font-weight="700">本地</text>
+  <text x="400" y="274" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="15" font-weight="700">入口/专线</text>
+  <text x="650" y="274" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="15" font-weight="700">落地</text>
+  <text x="96" y="356" fill="#64748b" font-family="system-ui" font-size="17">jichangh.blog · 线路与网络知识库</text>
+</svg>

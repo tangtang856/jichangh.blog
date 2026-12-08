@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场推荐选型维度示意图">
+  <rect width="800" height="450" fill="#eff6ff"/>
+  <rect x="56" y="54" width="688" height="342" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="96" y="114" fill="#0f4c81" font-family="system-ui" font-size="20" font-weight="700">SELECTION FRAMEWORK</text>
+  <text x="96" y="160" fill="#0f172a" font-family="system-ui" font-size="34" font-weight="800">机场推荐梯子推荐 · 场景化选型指南</text>
+  <rect x="96" y="205" width="286" height="58" rx="8" fill="#e0f2fe"/>
+  <rect x="412" y="205" width="286" height="58" rx="8" fill="#f0fdfa"/>
+  <rect x="96" y="280" width="286" height="58" rx="8" fill="#f1f5f9"/>
+  <rect x="412" y="280" width="286" height="58" rx="8" fill="#fef3c7"/>
+  <text x="118" y="241" fill="#0f4c81" font-family="system-ui" font-size="18" font-weight="700">稳定性与晚高峰可用率</text>
+  <text x="434" y="241" fill="#115e59" font-family="system-ui" font-size="18" font-weight="700">线路结构与协议兼容性</text>
+  <text x="118" y="316" fill="#334155" font-family="system-ui" font-size="18" font-weight="700">月付弹性与流量计费</text>
+  <text x="434" y="316" fill="#92400e" font-family="system-ui" font-size="18" font-weight="700">售后响应与风险控制</text>
+</svg>

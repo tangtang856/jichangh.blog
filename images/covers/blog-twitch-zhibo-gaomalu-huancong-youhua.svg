@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Twitch 1080p60 高码率直播不缓冲：节点选择与线路抖动要求">
+  <defs>
+    <linearGradient id="g_17217" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#31102f"/>
+      <stop offset="100%" stop-color="#701a75"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_17217)"/>
+  <circle cx="695" cy="85" r="180" fill="#f472b6" opacity="0.08"/>
+  <circle cx="115" cy="420" r="140" fill="#c084fc" opacity="0.07"/>
+  <g transform="translate(530,76)" stroke-width="2.5">
+        <polygon points="60,10 110,38 110,94 60,122 10,94 10,38" fill="rgba(255,255,255,0.1)" stroke="#f472b6"/>
+        <polygon points="160,65 210,93 210,149 160,177 110,149 110,93" fill="rgba(255,255,255,0.15)" stroke="#c084fc"/>
+        <polygon points="60,122 110,150 110,206 60,234 10,206 10,150" fill="rgba(255,255,255,0.07)" stroke="#fce7f3" stroke-opacity="0.6"/>
+      </g>
+  <rect x="48" y="54" width="242" height="34" rx="17" fill="#f472b6" opacity="0.22"/>
+  <text x="66" y="76" fill="#fce7f3" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">流媒体娱乐 · 流媒体娱乐</text>
+  <text x="48" y="156" fill="#ffffff" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">Twitch 1080p60 高码率直播</text>
+  <text x="48" y="206" fill="#f1f5f9" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">不缓冲：节点选择与线路抖…</text>
+  <rect x="48" y="236" width="96" height="5" rx="2.5" fill="#c084fc"/>
+  <text x="48" y="286" fill="#fce7f3" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" opacity="0.9">博客文章 · 深度图解与实操指南</text>
+  <text x="48" y="398" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15" opacity="0.8">机场汇 · jichangh.blog</text>
+  <text x="440" y="398" fill="#f472b6" font-family="ui-monospace, monospace" font-size="14" opacity="0.65">#172</text>
+</svg>
